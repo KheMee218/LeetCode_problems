@@ -1,0 +1,17 @@
+//I'm using C++ first they asked for the last word so we will count from the end but some have ' ' at the end so we have to get rid of that first then we count the last word and return the length of the last word
+class Solution {
+public:
+    int lengthOfLastWord(string s) {
+        int i = s.length() - 1;
+        while (i >= 0 && s[i] == ' ') {
+            i--;
+        }
+        int length = 0;
+        while (i >= 0 && s[i] != ' ') {
+            length++;
+            i--;
+        }
+        
+        return length;
+    }
+};
